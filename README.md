@@ -54,11 +54,15 @@ Prerequisites: an existing Anaconda installation.
 
 > **Local verification note (2026-12-15):** creating a dedicated
 > Python 3.12 environment failed repeatedly because downloads from
-> `repo.anaconda.com` were unreachable on the local network. By the
-> student's instruction, local verification therefore uses the
+> `repo.anaconda.com` were unreachable on the local network. Offline
+> recovery attempts in DATHEON-PY-00-R01 (cached Conda packages for a
+> Python 3.14 environment) also found no satisfiable offline plan, and
+> no pytest/ruff wheels are cached for a `venv` fallback. By the
+> student's approved exception, local verification therefore uses the
 > pre-installed Anaconda `base` environment (Python 3.14.6, pytest
 > 9.0.3, Ruff 0.15.1); no packages were installed into `base` by this
-> project. See `docs/environment.md` for the full deviation record.
+> project. Minimum supported Python is 3.12 (Ruff targets `py312`);
+> 3.14.6 is the version actually tested. See `docs/environment.md`.
 
 Create the dedicated environment from the reproducible specification:
 

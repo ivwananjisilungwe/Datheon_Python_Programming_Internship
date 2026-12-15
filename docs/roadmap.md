@@ -2,7 +2,7 @@
 
 | Mission      | Title                                   | Status         |
 |--------------|------------------------------------------|----------------|
-| DATHEON-PY-00 | Engineering Foundation                   | Complete (local)* |
+| DATHEON-PY-00 | Engineering Foundation                   | Complete         |
 | DATHEON-PY-01 | Hangman Word Guessing Game               | Not started    |
 | DATHEON-PY-02 | Stock Portfolio Performance Tracker      | Not started    |
 | DATHEON-PY-03 | Automated File Organizer                 | Not started    |

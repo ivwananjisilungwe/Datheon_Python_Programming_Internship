@@ -5,7 +5,7 @@ its verification gates pass with real command output.
 
 | Mission      | Title                                   | Status               | Date       |
 |--------------|------------------------------------------|----------------------|------------|
-| DATHEON-PY-00 | Engineering Foundation                  | Complete (local)*    | 2026-12-15 |
+| DATHEON-PY-00 | Engineering Foundation                  | Complete             | 2026-12-15 |
 | DATHEON-PY-01 | Hangman Word Guessing Game              | Not started          | —          |
 | DATHEON-PY-02 | Stock Portfolio Performance Tracker     | Not started          | —          |
 | DATHEON-PY-03 | Automated File Organizer                | Not started          | —          |
@@ -13,7 +13,10 @@ its verification gates pass with real command output.
 | DATHEON-PY-05 | Quality Assurance and Learning Review   | Not started          | —          |
 | DATHEON-PY-06 | Final Submission Preparation            | Not started          | —          |
 
-\* Local completion only: the GitHub push is still pending (see below).
+Environment exception (approved by the student in DATHEON-PY-00-R01):
+verification ran on the pre-installed Anaconda `base` Python 3.14.6
+because both online (3.12) and offline (cached 3.14) dedicated-environment
+creation were unavailable. See `docs/environment.md`.
 
 ## DATHEON-PY-00 — Engineering Foundation
 
@@ -33,10 +36,19 @@ its verification gates pass with real command output.
   `docs/environment.md`.
 - GitHub: repository creation via the authenticated `gh` token failed
   with `Resource not accessible by personal access token
-  (createRepository)`. The verified local commit is preserved on the
-  `feature/datheon-py-00-foundation` branch (and fast-forwarded to local
-  `main`) ready to push once an empty GitHub repository exists — see the
-  mission report for the exact step.
+  (createRepository)`, so the student created the public repository
+  manually. In DATHEON-PY-00-R01 the `origin` remote was configured and
+  the verified foundation history published to `main` and
+  `feature/datheon-py-00-foundation` (remote hashes verified with
+  `git ls-remote`; see the R01 mission report).
+- R01 environment recovery: two offline Conda attempts pinning cached
+  Python 3.14.6 packages failed on uncached transitive builds (xz,
+  ncurses, pygments, libexpat, xorg), and no pytest/ruff wheels are
+  cached for a `venv` fallback. The approved temporary exception —
+  use pre-installed `base` without modification — therefore stands.
+  Gates re-run in R01: pytest 5 passed, Ruff check passed, Ruff format
+  passed; `pip check` still reports only the pre-existing unrelated
+  `woeusb-ng` issue in `base`.
 - No internship task (Task 1–4) is implemented in this mission. All four
   tasks remain **Not started**.
 - Addendum (2026-12-15): official task briefs were read from the Datheon

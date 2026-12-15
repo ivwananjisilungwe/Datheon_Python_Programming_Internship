@@ -1,6 +1,12 @@
 # Datheon Python Programming Internship — tool configuration.
 # This file intentionally contains only test/lint/format configuration.
 # There is no package build configuration yet: no task has been implemented.
+#
+# Python version policy:
+# - Minimum supported version: 3.12 (Ruff target-version below pins the
+#   language level, so code must run on 3.12).
+# - Version actually tested locally: 3.14.6 (pre-installed Anaconda;
+#   DATHEON-PY-00/R01). See docs/environment.md.
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

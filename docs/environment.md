@@ -85,3 +85,42 @@ forbid. The tools this project actually uses — pytest 9.0.3 and Ruff
 0.15.1 — run correctly, as the passing test/lint/format gates above show.
 On a freshly created dedicated environment from `environment.yml`,
 `pip check` is expected to pass cleanly.
+
+## R01 recovery attempt (2026-12-15)
+
+DATHEON-PY-00-R01 tried to create a dedicated isolated environment
+**offline from the local Conda cache** (no network, no `base`
+modification), pinning the exact cached builds
+`python=3.14.6 pip=26.1.2 pytest=9.0.3 ruff=0.15.1`:
+
+- Attempt 1 failed in the offline solver/download phase: the cached
+  channel metadata selected newer transitive builds that are not in the
+  local package cache (`xz-5.8.4`, `ncurses-6.6`, `pygments-2.21.0`,
+  `libexpat-2.10.0`, `xorg-libx11-1.8.14`, `xorg-xorgproto-2025.1` —
+  only older builds such as xz 5.8.2 / ncurses 6.5 / pygments 2.20.0 are
+  cached).
+- Attempt 2 pinned those transitive dependencies to the cached versions;
+  the solve still failed (no satisfiable offline plan with the cached
+  build set).
+- A `pip`-cache check found no locally cached wheels for pytest/ruff, so
+  a `venv`-based fallback (without `--system-site-packages`) would have
+  produced an empty environment unable to run the gates.
+
+Per the R01 instructions, no further network retries were made. The
+student **approved a temporary environment exception**: use the
+pre-installed Anaconda `base` interpreter (Python 3.14.6) and its
+pre-installed pytest 9.0.3 / Ruff 0.15.1, **without installing or
+modifying anything in `base`**, for the foundation and the
+standard-library internship tasks. This exception is recorded here and
+in `docs/progress.md`; it does **not** claim that an isolated
+environment was created or that dependency verification passed inside
+one. The `pip check` limitation above (pre-existing `woeusb-ng` in
+`base`) remains unresolved by design — unrelated system dependencies
+are out of scope for this internship.
+
+Version policy (aligned in `pyproject.toml`, `environment.yml`, README
+and `tests/test_environment.py`): **minimum supported Python 3.12**
+(Ruff `target-version = "py312"`); **actually tested: Python 3.14.6**.
+When the network allows, recreate the dedicated environment with
+`conda env create -f environment.yml`, re-pin Python to 3.12 if desired,
+and re-run all gates inside it.

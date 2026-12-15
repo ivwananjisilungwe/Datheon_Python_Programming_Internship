@@ -14,12 +14,14 @@ from pathlib import Path
 
 
 def test_supported_python_version():
-    """Project code targets Python 3.12+ on the installed interpreter.
+    """Minimum supported Python is 3.12; the tested interpreter is 3.14.
 
-    The dedicated Python 3.12 Conda environment could not be downloaded
-    on 2026-12-15 (network failure to repo.anaconda.com), so verification
-    uses the pre-installed Anaconda base Python 3.14. See
-    docs/environment.md for the recorded deviation.
+    Ruff targets py312 (see pyproject.toml) so project code stays within
+    the Python 3.12 language level. Local verification during
+    DATHEON-PY-00/R01 ran on the pre-installed Python 3.14.6 because a
+    dedicated Python 3.12 environment could not be downloaded (network
+    failure to repo.anaconda.com on 2026-12-15). See docs/environment.md
+    for the recorded deviation and the environment actually used.
     """
     assert sys.version_info[:2] >= (3, 12)
 
