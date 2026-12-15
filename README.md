@@ -11,7 +11,10 @@ reproducible code whose behaviour is proven by automated tests rather
 than claimed.
 
 > Status: all four tasks are implemented and verified (151 automated
-> tests passing). The project was **submitted to Datheon on 2026-12-15**
+> tests passing). A live web demo of Tasks 1, 2 and 4 is deployed at
+> <https://datheon-python-demo.vercel.app> (source in `demo/`; the file
+> organizer remains CLI-only by safety design). The project was
+> **submitted to Datheon on 2026-12-15**
 > (Tasks 2, 3 and 4) and is **awaiting directorate evaluation**;
 > certification has not been issued and is not claimed.
 

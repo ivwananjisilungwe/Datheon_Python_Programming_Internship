@@ -85,3 +85,8 @@ author's LinkedIn profile; the dashboard confirmed receipt with
 Under Review). Certification is issued only upon successful directorate
 evaluation and is **not** claimed here. The dashboard allows editing
 the submission for 24 hours after submitting.
+
+Live demo (added 2026-12-15 via Edit/Revise within the 24-hour window):
+<https://datheon-python-demo.vercel.app> — Vercel deployment of the `demo/`
+folder (production deployment `dpl_6NNCRWHsi97ihYqQFNtpqJhpGbLS` READY;
+all three API endpoints smoke-tested live with HTTP 200).
