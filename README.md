@@ -10,9 +10,10 @@ It is a learning portfolio: the aim throughout was readable,
 reproducible code whose behaviour is proven by automated tests rather
 than claimed.
 
-> Status: all four tasks are implemented and verified locally
-> (151 automated tests passing). Internship submission to Datheon has
-> **not** yet been made and no certification is claimed.
+> Status: all four tasks are implemented and verified (151 automated
+> tests passing). The project was **submitted to Datheon on 2026-12-15**
+> (Tasks 2, 3 and 4) and is **awaiting directorate evaluation**;
+> certification has not been issued and is not claimed.
 
 ## Task catalogue
 
@@ -153,9 +154,9 @@ one reply.
 
 Missions DATHEON-PY-00 (foundation, incl. R01 recovery/publication),
 PY-01…PY-04 (the four tasks) and PY-05 (final QA) are complete;
-PY-06 (submission preparation) is prepared but **not submitted** —
-submission through the Datheon portal awaits the author's decision.
-See `docs/roadmap.md` and `docs/progress.md`.
+PY-06 submission was executed on 2026-12-15 with the author's
+authorization (submitted tasks: 2, 3 and 4) and the project is under
+directorate review. See `docs/roadmap.md` and `docs/progress.md`.
 
 ## Author
 

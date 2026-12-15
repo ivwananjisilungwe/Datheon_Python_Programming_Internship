@@ -8,7 +8,7 @@
 | DATHEON-PY-03 | Automated File Organizer                 | Complete                  |
 | DATHEON-PY-04 | Rule-Based Terminal Chatbot              | Complete                  |
 | DATHEON-PY-05 | Quality Assurance and Learning Review    | Complete                  |
-| DATHEON-PY-06 | Final Submission Preparation             | Prepared, not submitted   |
+| DATHEON-PY-06 | Final Submission Preparation             | Submitted 2026-12-15 (under review) |
 
 Notes:
 
@@ -24,5 +24,7 @@ Notes:
   Anaconda Python 3.14.6 under student approval because dedicated
   environment creation was network-blocked. Minimum supported Python
   is 3.12. See `docs/environment.md`.
-- Submission (PY-06) is intentionally **not** executed by the agent:
-  it is the author's step in the Datheon portal.
+- Submission (PY-06) was executed on 2026-12-15 at the author's explicit
+  instruction (Tasks 2, 3 and 4); the dashboard shows Step 03
+  "Under Review". Certification follows only from a successful
+  directorate evaluation and is not claimed by this repository.

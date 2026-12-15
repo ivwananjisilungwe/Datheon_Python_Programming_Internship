@@ -11,7 +11,7 @@ its verification gates pass with real command output.
 | DATHEON-PY-03 | Automated File Organizer                | Complete            | 2026-12-15 |
 | DATHEON-PY-04 | Rule-Based Terminal Chatbot             | Complete            | 2026-12-15 |
 | DATHEON-PY-05 | Quality Assurance and Learning Review   | Complete            | 2026-12-15 |
-| DATHEON-PY-06 | Final Submission Preparation            | Prepared, not submitted | —      |
+| DATHEON-PY-06 | Final Submission Preparation            | Submitted (under review) | 2026-12-15 |
 
 ## DATHEON-PY-00 — Engineering Foundation (+ R01)
 
@@ -73,11 +73,15 @@ private study materials in tracked files. All four applications were
 re-executed successfully (win/loss games, portfolio demo + CSV, organizer
 dry-run/apply on synthetic fixtures, multi-intent chatbot conversation).
 
-## DATHEON-PY-06 — Submission Preparation
+## DATHEON-PY-06 — Submission Preparation (submitted)
 
-Prepared (comparison and recommendation in the private final-review
-notes): recommended submission tasks are **Task 2, Task 3 and Task 4**
-(all four implementations remain in the repository). **Not submitted** —
-no portal submission has been made and no certification is claimed.
-Submission is the author's explicit step via the Datheon dashboard
-form (note its 24-hour edit policy after submitting).
+Comparison and recommendation are recorded in the author's private
+final-review notes: submitted tasks are **Task 2, Task 3 and Task 4**
+(all four implementations remain in the repository). At the author's
+explicit instruction, the submission was executed in the Datheon
+student dashboard on **2026-12-15** with this repository's URL and the
+author's LinkedIn profile; the dashboard confirmed receipt with
+"Project Submitted & Awaiting Directorate Evaluation" (Step 03:
+Under Review). Certification is issued only upon successful directorate
+evaluation and is **not** claimed here. The dashboard allows editing
+the submission for 24 hours after submitting.
