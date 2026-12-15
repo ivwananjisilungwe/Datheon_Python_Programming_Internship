@@ -21,6 +21,13 @@ line-length = 88
 # UP: pyupgrade-style modernisation suggestions.
 select = ["E", "F", "I", "UP"]
 
+[tool.ruff.lint.per-file-ignores]
+# demo/api/*.py are copies of the tested task modules with a Vercel HTTP
+# handler appended (imports at the bottom by construction) plus an
+# embedded FAQ dataset whose answer strings exceed 88 chars. The
+# originals under task_*/ remain fully linted.
+"demo/api/*.py" = ["E402", "E501"]
+
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
