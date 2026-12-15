@@ -39,3 +39,8 @@ its verification gates pass with real command output.
   mission report for the exact step.
 - No internship task (Task 1–4) is implemented in this mission. All four
   tasks remain **Not started**.
+- Addendum (2026-12-15): official task briefs were read from the Datheon
+  student dashboard and the three provided datasets downloaded to the
+  private study workspace (Hangman word list, S&P 500 constituents CSV,
+  chatbot sample FAQ JSON; SHA-256 verified). Task READMEs now record the
+  official objectives and deliverables. No task code has been written.
