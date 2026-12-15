@@ -3,56 +3,81 @@
 Factual mission completion record. A mission is marked complete only when
 its verification gates pass with real command output.
 
-| Mission      | Title                                   | Status               | Date       |
-|--------------|------------------------------------------|----------------------|------------|
-| DATHEON-PY-00 | Engineering Foundation                  | Complete             | 2026-12-15 |
-| DATHEON-PY-01 | Hangman Word Guessing Game              | Not started          | —          |
-| DATHEON-PY-02 | Stock Portfolio Performance Tracker     | Not started          | —          |
-| DATHEON-PY-03 | Automated File Organizer                | Not started          | —          |
-| DATHEON-PY-04 | Rule-Based Terminal Chatbot             | Not started          | —          |
-| DATHEON-PY-05 | Quality Assurance and Learning Review   | Not started          | —          |
-| DATHEON-PY-06 | Final Submission Preparation            | Not started          | —          |
+| Mission      | Title                                   | Status              | Date       |
+|--------------|------------------------------------------|---------------------|------------|
+| DATHEON-PY-00 | Engineering Foundation (+R01 recovery)  | Complete (published)| 2026-12-15 |
+| DATHEON-PY-01 | Hangman Word Guessing Game              | Complete            | 2026-12-15 |
+| DATHEON-PY-02 | Stock Portfolio Performance Tracker     | Complete            | 2026-12-15 |
+| DATHEON-PY-03 | Automated File Organizer                | Complete            | 2026-12-15 |
+| DATHEON-PY-04 | Rule-Based Terminal Chatbot             | Complete            | 2026-12-15 |
+| DATHEON-PY-05 | Quality Assurance and Learning Review   | Complete            | 2026-12-15 |
+| DATHEON-PY-06 | Final Submission Preparation            | Prepared, not submitted | —      |
 
-Environment exception (approved by the student in DATHEON-PY-00-R01):
-verification ran on the pre-installed Anaconda `base` Python 3.14.6
-because both online (3.12) and offline (cached 3.14) dedicated-environment
-creation were unavailable. See `docs/environment.md`.
+## DATHEON-PY-00 — Engineering Foundation (+ R01)
 
-## DATHEON-PY-00 — Engineering Foundation
+- Foundation scaffold, configuration, documentation and environment
+  smoke tests committed as `569f10d`; official task requirements and
+  datasets recorded in `7129328`.
+- Environment exception (student-approved): dedicated Conda environment
+  creation failed online (3.12, network) and offline (cached 3.14
+  transitive builds missing); verification used pre-installed Anaconda
+  `base` Python 3.14.6 / pytest 9.0.3 / Ruff 0.15.1 **without modifying
+  base**. Minimum supported Python remains 3.12 (Ruff `py312`); 3.14.6
+  is the tested version. Details: `docs/environment.md`.
+- R01 corrections committed as `0539c57` ("fix: document and verify
+  Python environment compatibility"); foundation published to GitHub
+  (`main` + `feature/datheon-py-00-foundation`, remote hashes verified
+  with `git ls-remote`) after the owner created the empty public repo
+  manually (token lacked `createRepository` permission).
 
-- Scope completed: reproducible repository scaffold under
-  `~/Documents/Internships/Datheon_Python_Programming_Internship`,
-  configuration (`pyproject.toml`, `.editorconfig`, `.gitignore`,
-  `environment.yml`), project `AGENTS.md`, public documentation, four
-  task folders with Not-started READMEs, and environment smoke tests.
-  Private study notes live outside the repository at
-  `~/Documents/Internships/Study_Notes/Datheon_Python_Programming`.
-- Verified 2026-12-15 with the pre-installed Anaconda `base` environment
-  (Python 3.14.6, pytest 9.0.3, Ruff 0.15.1): **pytest 5 passed; Ruff
-  check passed; Ruff format check passed.** `pip check` reports a
-  pre-existing, unrelated `woeusb-ng` dependency problem in `base`;
-  this mission installed nothing into `base`. Details and the
-  Python 3.12-environment deviation record are in
-  `docs/environment.md`.
-- GitHub: repository creation via the authenticated `gh` token failed
-  with `Resource not accessible by personal access token
-  (createRepository)`, so the student created the public repository
-  manually. In DATHEON-PY-00-R01 the `origin` remote was configured and
-  the verified foundation history published to `main` and
-  `feature/datheon-py-00-foundation` (remote hashes verified with
-  `git ls-remote`; see the R01 mission report).
-- R01 environment recovery: two offline Conda attempts pinning cached
-  Python 3.14.6 packages failed on uncached transitive builds (xz,
-  ncurses, pygments, libexpat, xorg), and no pytest/ruff wheels are
-  cached for a `venv` fallback. The approved temporary exception —
-  use pre-installed `base` without modification — therefore stands.
-  Gates re-run in R01: pytest 5 passed, Ruff check passed, Ruff format
-  passed; `pip check` still reports only the pre-existing unrelated
-  `woeusb-ng` issue in `base`.
-- No internship task (Task 1–4) is implemented in this mission. All four
-  tasks remain **Not started**.
-- Addendum (2026-12-15): official task briefs were read from the Datheon
-  student dashboard and the three provided datasets downloaded to the
-  private study workspace (Hangman word list, S&P 500 constituents CSV,
-  chatbot sample FAQ JSON; SHA-256 verified). Task READMEs now record the
-  official objectives and deliverables. No task code has been written.
+## DATHEON-PY-01 — Hangman (`da57936`)
+
+`task_01_hangman/hangman.py` on branch `feature/datheon-py-01-hangman`,
+fast-forwarded to `main` and pushed. 35 tests passed; win/loss/seeded
+terminal demos verified. Official word list vendored as `words.txt`.
+
+## DATHEON-PY-02 — Stock Portfolio Tracker (`1000cbb`)
+
+`task_02_stock_portfolio/portfolio.py` (Decimal calculations, weighted
+returns, CSV export, synthetic-labelled prices fixture) on branch
+`feature/datheon-py-02-stock-portfolio`, fast-forwarded and pushed.
+35 tests passed; `--demo` verified (invested 3870.00, market 6057.90,
+weighted return 56.53%). Official dataset inspection recorded: 503
+symbols, no duplicates/missing, **no price column**.
+
+## DATHEON-PY-03 — File Organizer (`3fedc3b`)
+
+`task_03_file_organizer/organizer.py` (dry-run default, `--apply` to
+move, no delete/overwrite, symlink + dangerous-target refusal) on branch
+`feature/datheon-py-03-file-organizer`, fast-forwarded and pushed.
+36 tests passed; dry-run/apply demo on synthetic files verified
+(collision renamed, original preserved, hidden file skipped).
+
+## DATHEON-PY-04 — Rule-Based Chatbot (`ad3d8b9`)
+
+`task_04_chatbot/chatbot.py` (prioritised regex intents, multi-intent
+replies, validated official FAQ dataset, stage machine) on branch
+`feature/datheon-py-04-chatbot`, fast-forwarded and pushed. 40 tests
+passed; scripted live conversation verified incl. multi-intent reply and
+clean exit.
+
+## DATHEON-PY-05 — Final QA
+
+Repository-wide gates on Python 3.14.6: **151 passed** (5 environment +
+35 Hangman + 35 Portfolio + 36 Organizer + 40 Chatbot); Ruff check and
+format check passed; `compileall` passed. `python -m pip check` still
+reports only the pre-existing unrelated `woeusb-ng` failure in the shared
+`base` environment (not repaired; nothing installed by this project).
+Privacy review: no credentials, application IDs, personal emails or
+private study materials in tracked files. All four applications were
+re-executed successfully (win/loss games, portfolio demo + CSV, organizer
+dry-run/apply on synthetic fixtures, multi-intent chatbot conversation).
+
+## DATHEON-PY-06 — Submission Preparation
+
+Prepared (comparison and recommendation in the private final-review
+notes): recommended submission tasks are **Task 2, Task 3 and Task 4**
+(all four implementations remain in the repository). **Not submitted** —
+no portal submission has been made and no certification is claimed.
+Submission is the author's explicit step via the Datheon dashboard
+form (note its 24-hour edit policy after submitting).

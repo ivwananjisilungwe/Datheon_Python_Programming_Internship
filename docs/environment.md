@@ -124,3 +124,19 @@ and `tests/test_environment.py`): **minimum supported Python 3.12**
 When the network allows, recreate the dedicated environment with
 `conda env create -f environment.yml`, re-pin Python to 3.12 if desired,
 and re-run all gates inside it.
+
+## Final QA results (DATHEON-PY-05, 2026-12-15)
+
+Same interpreter/tools as above (Python 3.14.6, pytest 9.0.3,
+Ruff 0.15.1), run against the finished repository:
+
+| Check | Result |
+|---|---|
+| `python -m pytest -q` | **151 passed** (5 environment + 35 Hangman + 35 Portfolio + 36 Organizer + 40 Chatbot) |
+| `python -m ruff check .` | **All checks passed** |
+| `python -m ruff format --check .` | **10 files already formatted** |
+| `python -m compileall -q` (all four task dirs) | **OK** |
+| `python -m pip check` | **Failed (pre-existing `woeusb-ng` in shared `base` only — unchanged, not repaired, nothing installed by this project)** |
+
+Minimum supported Python remains **3.12** (Ruff `py312`); **3.14.6** is
+the version actually tested for every gate above.
