@@ -1,0 +1,20 @@
+# Datheon Python Programming Internship — tool configuration.
+# This file intentionally contains only test/lint/format configuration.
+# There is no package build configuration yet: no task has been implemented.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+# E/F: essential pycodestyle/pyflakes errors. I: import sorting.
+# UP: pyupgrade-style modernisation suggestions.
+select = ["E", "F", "I", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

@@ -1,0 +1,15 @@
+# Reproducible dedicated environment for this project.
+# Local verification on 2026-12-15 used the pre-installed Anaconda base
+# environment (Python 3.14.6) because downloading a new Python 3.12
+# environment failed on the local network (repo.anaconda.com HTTP 000).
+# See docs/environment.md. This file recreates an equivalent dedicated
+# environment with the same Python 3.14 toolchain on a healthy network:
+#   conda env create -f environment.yml
+name: datheon-python
+channels:
+  - defaults
+dependencies:
+  - python=3.14
+  - pip
+  - pytest
+  - ruff

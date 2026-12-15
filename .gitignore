@@ -1,0 +1,46 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual / Conda environments created inside the project (if any)
+.venv/
+venv/
+env/
+
+# Test, lint and coverage outputs
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.mypy_cache/
+
+# IDE / editor temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+/tmp/
+
+# Downloaded datasets and generated data
+# (datasets/README.md is preserved so the directory stays tracked)
+datasets/*
+!datasets/README.md
+
+# Personal study notes must never be committed from this repository
+Study_Notes/
+Datheon_Python_Programming/
+*Study_Notes*.md
