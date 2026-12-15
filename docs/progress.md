@@ -76,7 +76,7 @@ dry-run/apply on synthetic fixtures, multi-intent chatbot conversation).
 ## DATHEON-PY-06 — Submission Preparation (submitted)
 
 Comparison and recommendation are recorded in the author's private
-final-review notes: submitted tasks are **Task 2, Task 3 and Task 4**
+final-review notes: the originally recommended submission tasks were **Task 2, Task 3 and Task 4** (the portal form ultimately persisted all four tasks as completed)
 (all four implementations remain in the repository). At the author's
 explicit instruction, the submission was executed in the Datheon
 student dashboard on **2026-12-15** with this repository's URL and the

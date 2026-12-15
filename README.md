@@ -15,7 +15,8 @@ than claimed.
 > <https://datheon-python-demo.vercel.app> (source in `demo/`; the file
 > organizer remains CLI-only by safety design). The project was
 > **submitted to Datheon on 2026-12-15**
-> (Tasks 2, 3 and 4) and is **awaiting directorate evaluation**;
+> (all four tasks ticked completed; Tasks 2-4 were the recommended
+> three) and is **awaiting directorate evaluation**;
 > certification has not been issued and is not claimed.
 
 ## Task catalogue
